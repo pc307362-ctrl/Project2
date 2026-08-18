@@ -1,0 +1,49 @@
+.aa {
+    height: 450px;
+    width: 600px;
+    border: 2px solid black;
+    
+}
+.a {
+    background-color: rgb(60, 127, 215);
+    text-align: center;
+    color: white;
+}
+.b{
+    text-align: left;
+}
+#xyz{
+    color: rgb(32, 107, 205);
+}
+#ap {
+    background-color: rgb(60,127,215);
+    height: 30px;
+    width: 250px;
+    color: white;
+}
+#as {
+    height: 30px;
+    width: 250px;
+}
+.d {
+    height: 30px;
+    width: 600px;
+    background-color: rgb(166, 207, 220);
+    text-align: center;
+}
+.c{
+    background-color: rgb(210, 242, 178);
+    
+}
+#abc {
+    display: flex;
+    gap: 10px;
+}
+#ps {
+    color: rgb(19, 150, 19);
+}
+#q {
+    display: flex;
+    justify-content: center;
+    border-radius: 20px;
+}
